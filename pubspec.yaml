@@ -1,0 +1,47 @@
+name: football_updates
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.5
+  http: ^1.4.0
+  intl: ^0.20.2
+  lottie: ^3.1.2
+  flutter_native_splash: ^2.4.0
+  shared_preferences: ^2.2.2
+  google_mobile_ads: ^7.0.0
+  gma_mediation_meta: ^1.5.1
+  gma_mediation_applovin: ^2.5.2
+  webview_flutter: ^4.13.1
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.13.1" # Add this line
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_logo.png" # Path to your high-res logo
+  adaptive_icon_background: "#1A1F36" # Your Navy brand color (Android only)
+  adaptive_icon_foreground: "assets/images/app_logo.png" # Optional
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/lottie/
